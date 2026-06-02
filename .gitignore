@@ -1,0 +1,6 @@
+# SDD 本地状态（不提交）
+.sdd/status.md
+.sdd/lessons.md
+.sdd/test-credentials.md
+.sdd/db-credentials.md
+.sdd/.cache/
